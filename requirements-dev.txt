@@ -1,5 +1,5 @@
 pre-commit==4.5.1
 black==26.1.0
-ruff==0.14.14
+ruff==0.15.6
 pytest-cov==7.0.0
 codecov==2.1.13
